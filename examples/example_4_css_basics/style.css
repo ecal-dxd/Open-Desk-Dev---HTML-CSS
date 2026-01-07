@@ -1,0 +1,38 @@
+body {
+	font-family: monospace;
+	line-height: 1.5;
+}
+
+/* 2. Structural regions */
+header,
+footer {
+	padding: 1rem;
+}
+ul {
+	display: flex;
+	gap: 1rem;
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+.project-item a {
+	text-decoration: none;
+	padding: 0.5rem;
+	border: 1px solid black;
+}
+img {
+	width: 100%;
+	height: auto;
+}
+
+h1 {
+	font-size: 2rem;
+}
+
+.intro-content {
+	padding: 1rem;
+}
+
+.text-block {
+	margin-bottom: 1rem;
+}
